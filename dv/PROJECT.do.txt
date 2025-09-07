@@ -1,0 +1,7 @@
+vlib work
+vlog UART_TX.v UART_RX.v APB_UART_tb.v APB_UART.v
+vsim -gui work.tb_APB_UART
+add wave *
+add wave -position insertpoint sim:/tb_APB_UART/dut/*
+add wave -position insertpoint sim:/tb_APB_UART/dut/part2/*
+run -all
